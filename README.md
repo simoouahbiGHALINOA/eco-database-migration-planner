@@ -440,13 +440,13 @@ NEXT to: Ghali and Noa
 <!-- Account verification: simoouahbiGHALINOA -->
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🗃️ 📊 📅 🧭 🗄️ 🥦 🐍 Database Migration Planner
 
-**Database Migration Planner** - Go deterministic topological ordering for migration dependencies
+**About:** Go deterministic topological ordering for migration dependencies
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-database-migration-planner/](https://simoouahbighalinoa.github.io/eco-database-migration-planner/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
