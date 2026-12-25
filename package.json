@@ -1,5 +1,5 @@
 {
-  "name": "eco-database-migration-planner",
+  "name": "@eco/database-migration-planner",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
